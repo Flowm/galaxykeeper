@@ -27,25 +27,25 @@
   },
   "dependencies": {
     "fflate": "^0.8.4",
-    "three": "^0.187.0",
-    "vue": "^3.5.47"
+    "three": "^0.188.0",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.11",
-    "@types/three": "^0.187.0",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
     "@vite-pwa/assets-generator": "^2.0.0",
-    "@vitejs/plugin-vue": "^6.1.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
     "tailwindcss": "^4.3.5",
     "typescript": "catalog:",
-    "vite": "^8.4.2",
+    "vite": "^8.4.6",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.5"
   },
-  "packageManager": "pnpm@12.28.0"
+  "packageManager": "pnpm@12.31.0"
 }
